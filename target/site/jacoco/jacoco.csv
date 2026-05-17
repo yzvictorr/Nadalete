@@ -1,0 +1,8 @@
+GROUP,PACKAGE,CLASS,INSTRUCTION_MISSED,INSTRUCTION_COVERED,BRANCH_MISSED,BRANCH_COVERED,LINE_MISSED,LINE_COVERED,COMPLEXITY_MISSED,COMPLEXITY_COVERED,METHOD_MISSED,METHOD_COVERED
+nadalete,br.com.nadalete,Cargo,0,27,0,0,0,5,0,1,0,1
+nadalete,br.com.nadalete,Person,3,24,0,0,1,9,1,4,1,4
+nadalete,br.com.nadalete,Email,3,12,0,0,1,5,1,2,1,2
+nadalete,br.com.nadalete,PersonDAO,17,69,6,14,5,15,6,7,1,2
+nadalete,br.com.nadalete,SalaryCalculator,15,33,4,5,1,5,3,4,0,2
+nadalete,br.com.nadalete,Triangle,3,46,2,20,1,9,3,10,1,1
+nadalete,br.com.nadalete,Employee,0,21,0,0,0,8,0,3,0,3
